@@ -1,6 +1,6 @@
 cask "winamp" do
-  version "1.0,31"
-  sha256 "8c77348b26e0e65254ce093eb97e716e06db42f7de5d031c1cdef60f3060da66"
+  version "1.0,32"
+  sha256 "ab37f7eba8a9f62911377630fcce4e8fdb07d155c4863fe3c9ad0e3dc127b2bf"
 
   url "https://assets.winampformac.com/winamp-#{version.csv.first}.dmg"
   name "Winamp for Mac"
